@@ -2,3 +2,16 @@ Hyperty Development Toolkit
 =========================
 
 This repository provides required tools to develop Hyperties and a few demos. Currently the toolkit can be used to develop hyperties to be executed in the Browser or in the NodeJS;
+
+- [Overview](#overview)
+- Quick Guide Setup
+  - [Setup form source code](#code)
+  - [Setup with docker and docker-compose](#docker)
+- [First Hyperty Development](#first)
+- Cloud and Local development environment
+  - [Cloud](#cloud)
+  - [Local](#local)
+- [The Repository structure](#repository)
+- [Gulp Tasks](#tasks)
+  - [Start server](#serve)
+  - [Encode components](#encode)
