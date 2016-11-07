@@ -11,7 +11,7 @@ This repository provides required tools to develop Hyperties and a few demos. Cu
 - [Cloud and Local development environment](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Cloud-and-Local-development-environment)
   - [Cloud](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Cloud-and-Local-development-environment#cloud)
   - [Local](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Cloud-and-Local-development-environment#local)
-- [The Repository structure](#repository)
+- [The Repository structure](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Repository-structure)
 - [Gulp Tasks](#tasks)
   - [Start server](#serve)
   - [Encode components](#encode)
