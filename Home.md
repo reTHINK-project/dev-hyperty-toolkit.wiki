@@ -4,9 +4,9 @@ Hyperty Development Toolkit
 This repository provides required tools to develop Hyperties and a few demos. Currently the toolkit can be used to develop hyperties to be executed in the Browser or in the NodeJS;
 
 - [Overview](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Overview)
-- Quick Guide Setup
-  - [Setup form source code](#code)
-  - [Setup with docker and docker-compose](#docker)
+- [Quick Guide Setup](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Quick-Guide-Setup)
+  - [Setup form source code](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Quick-Guide-Setup#code)
+  - [Setup with docker and docker-compose](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Quick-Guide-Setup#docker)
 - [First Hyperty Development](#first)
 - Cloud and Local development environment
   - [Cloud](#cloud)
