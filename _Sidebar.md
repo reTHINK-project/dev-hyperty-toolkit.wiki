@@ -1,6 +1,0 @@
-- [Home](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki)
-- [Overview](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Overview)
-- [QuickGuide Setup](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Quick-Guide-Setup)
-  - [Source Code](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Quick-Guide-Setup#code)
-  - [Docker and docker-compose](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/Quick-Guide-Setup#docker)
-- [First Hyperty Development](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki/First-Hyperty-Development)
