@@ -2,6 +2,13 @@
 
 ### From source code
 
+We recommend the [nvm](https://github.com/creationix/nvm#install-script) installation to can use node without `sudo` command.
+
+Required:
+```shell
+npm install -g gulp-cli karma-cli
+```
+
 To setup the Hyperty development (starter project), make sure you have nodeJS available in your environment, perform the steps below. In case you want to use Hyperties in your Application please read [this tutorial](docs/tutorials/development-of-apps.md).
 **NOTE for Windows Users:** You should use "Windows PowerShell" and not the standard command line.
 
