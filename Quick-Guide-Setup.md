@@ -2,7 +2,7 @@
 
 ### From source code
 
-We recommend the [nvm](https://github.com/creationix/nvm#install-script) installation to can use node without `sudo` command.
+**NOTE:** We recommend the [nvm](https://github.com/creationix/nvm#install-script) installation to can use node without `sudo` command.
 
 Required:
 ```shell
