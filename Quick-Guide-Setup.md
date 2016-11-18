@@ -18,13 +18,20 @@ To setup the Hyperty development (starter project), make sure you have nodeJS av
 
 3. Create the folder that will contain your Hyperty source code Side by side with toolkit folder. We strongly recommend you to use the "official" Hyperty repository by cloning [dev-hyperty](https://github.com/reTHINK-project/dev-hyperty). IN case you prefer to use something else, you must create a sub-folder "src" where your Hyperty source code will be stored (`<foldername>/src`) and a sub-folder "examples" containing demos/tests for your hyperties.
 
-4. run the local http-server and catalogue with `npm run start:browser` or `npm run start:node` in case you are developing Hyperties for NodeJS. A list of folders that are side by side with the toolkit folder will be presented. Select the one you have created in previous step  to contain your hyperty source.
-   You also have an mode which can start the toolkit without environment restrictions with `npm run start:all`
+4. run the local http-server and catalogue with `npm run start:browser` or `npm run start:node` in case you are developing Hyperties for NodeJS. 
+A list of folders that are side by side with the toolkit folder will be presented. Select the one you have created in previous step  to contain your hyperty source.
+You also have an mode which can start the toolkit without environment restrictions with `npm run start:all`
+
+   **Note:**
+   > If you are in linux, probably you will have problems running the `npm run start:browser` or `npm run start:node` because you will need the `sudo` privileges, so, you can solve this problem with this command:
+   ```shell
+   sudo setcap 'cap_net_bind_service=+ep' `which node`
+   ```
 
 5. Check the following url's to allow the certificates:
 
-  * https://localhost
-  * https://catalogue.localhost
+  * [https://localhost](https://localhost)
+  * [https://catalogue.localhost](https://catalogue.localhost)
 
 6. Open `https://localhost` with your favorite browser and select your Hyperty to execute.
 
