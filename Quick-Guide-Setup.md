@@ -6,7 +6,7 @@
 
 Required:
 ```shell
-npm install -g gulp-cli karma-cli
+npm install -g karma-cli gulp-cli browserify
 ```
 
 To setup the Hyperty development (starter project), make sure you have nodeJS available in your environment, perform the steps below. In case you want to use Hyperties in your Application please read [this tutorial](docs/tutorials/development-of-apps.md).
